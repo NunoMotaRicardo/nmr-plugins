@@ -40,10 +40,11 @@ copilot plugin install etoro-cli@nmr-plugins
 copilot plugin install ibkr-cli@nmr-plugins
 ```
 
-### Cursor, Gemini CLI, Antigravity
+### Cursor, Antigravity, Gemini CLI
 
 - **Cursor**: add `NunoMotaRicardo/nmr-plugins` as a plugin marketplace and install the plugin you want.
-- **Gemini CLI / Antigravity**: install straight from a plugin's repo URL (for example `gemini extensions install https://github.com/NunoMotaRicardo/etoro-cli`).
+- **Antigravity**: install straight from a plugin's repo URL (`agy plugin install https://github.com/NunoMotaRicardo/nmr-adlc`, `.../etoro-cli`, or `.../ibkr-cli`).
+- **Gemini CLI**: install straight from a plugin's repo URL (`gemini extensions install https://github.com/NunoMotaRicardo/nmr-adlc`, `.../etoro-cli`, or `.../ibkr-cli`).
 
 ## CLI binaries for `etoro-cli` and `ibkr-cli`
 

@@ -1,0 +1,38 @@
+{
+  "name": "nmr-plugins",
+  "displayName": "NMR Plugins",
+  "description": "NunoMotaRicardo's AI plugins",
+  "owner": {
+    "name": "NunoMotaRicardo"
+  },
+  "plugins": [
+    {
+      "name": "adlc",
+      "repo": "NunoMotaRicardo/nmr-adlc",
+      "description": "Developer lifecycle skills: brainstorm, research, PM, implement, PR review, diagnose, prototype and repo setup.",
+      "category": "productivity",
+      "codexCategory": "Productivity"
+    },
+    {
+      "name": "etoro",
+      "repo": "NunoMotaRicardo/e-toro-plugin-ai",
+      "description": "eToro Public API for AI agents: market data, portfolio, watchlists and demo-first trading, with guided key setup.",
+      "category": "finance",
+      "codexCategory": "Finance"
+    },
+    {
+      "name": "ibkr-cli",
+      "repo": "NunoMotaRicardo/ibkr-cli",
+      "description": "Token-lean Go CLI and skill for the Interactive Brokers MCP connector: quotes, positions, options, screeners, alerts and order instructions, with guided OAuth connect.",
+      "category": "finance",
+      "codexCategory": "Finance"
+    },
+    {
+      "name": "etoro-cli",
+      "repo": "NunoMotaRicardo/etoro-cli",
+      "description": "Token-lean Go CLI and skill for the eToro Public API: quotes, portfolio, watchlists and demo-first trading, with guided API-key connect.",
+      "category": "finance",
+      "codexCategory": "Finance"
+    }
+  ]
+}
