@@ -43,7 +43,23 @@ copilot plugin install adlc@nmr-plugins
 
 **Cursor** — add `NunoMotaRicardo/nmr-plugins` as a plugin marketplace and install `adlc`, `etoro-cli`, or `ibkr-cli`.
 
-**Gemini CLI, Antigravity** — install directly from a plugin's repo (for example `gemini extensions install https://github.com/NunoMotaRicardo/etoro-cli`); see that plugin's README.
+**Antigravity**
+
+```bash
+agy plugin install https://github.com/NunoMotaRicardo/nmr-adlc
+# or install one of the CLI plugins:
+agy plugin install https://github.com/NunoMotaRicardo/etoro-cli
+agy plugin install https://github.com/NunoMotaRicardo/ibkr-cli
+```
+
+**Gemini CLI**
+
+```bash
+gemini extensions install https://github.com/NunoMotaRicardo/nmr-adlc
+# or:
+gemini extensions install https://github.com/NunoMotaRicardo/etoro-cli
+gemini extensions install https://github.com/NunoMotaRicardo/ibkr-cli
+```
 
 For the CLI plugins (`etoro-cli` and `ibkr-cli`), the plugin installs the Agent Skill; install the matching Go binary separately (`go install`) and run `connect` once in a terminal before using it with an agent:
 
@@ -56,9 +72,11 @@ Claude Code is what I use daily. The other tools are supported on a best-effort 
 
 ## How it is organised
 
-This repo only holds the marketplace indexes, one per tool format, all listing the same plugins:
+This repo holds a single plugin catalog (`plugins.json`) and generates the marketplace indexes, one per tool format, all listing the same plugins:
 
 ```
+plugins.json                      source catalog
+scripts/generate-marketplaces.py  generates and validates (--check) the indexes below
 .claude-plugin/marketplace.json   Claude Code and Copilot CLI
 .agents/plugins/marketplace.json  Codex
 .cursor-plugin/marketplace.json   Cursor
