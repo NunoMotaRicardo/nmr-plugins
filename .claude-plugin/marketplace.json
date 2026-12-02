@@ -15,6 +15,15 @@
       "category": "productivity"
     },
     {
+      "name": "adlc-v2",
+      "source": {
+        "source": "github",
+        "repo": "NunoMotaRicardo/nmr-adlc-v2"
+      },
+      "description": "Agentic developer lifecycle v2: optional analyst discovery, PM Request control plane, autonomous coder/tester/reviewer agents, and multi-identity GitHub Apps.",
+      "category": "productivity"
+    },
+    {
       "name": "etoro",
       "source": {
         "source": "github",

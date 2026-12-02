@@ -17,6 +17,18 @@
       "category": "Productivity"
     },
     {
+      "name": "adlc-v2",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/NunoMotaRicardo/nmr-adlc-v2.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "etoro",
       "source": {
         "source": "url",
