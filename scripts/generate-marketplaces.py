@@ -98,7 +98,6 @@ def build_targets(catalog: dict) -> dict[Path, str]:
     fmt = lambda obj: json.dumps(obj, indent=2) + "\n"
     return {
         ROOT / ".claude-plugin" / "marketplace.json": fmt(claude_cursor),
-        ROOT / ".github" / "plugin" / "marketplace.json": fmt(claude_cursor),
         ROOT / ".cursor-plugin" / "marketplace.json": fmt(claude_cursor),
         ROOT / ".agents" / "plugins" / "marketplace.json": fmt(codex),
     }
