@@ -19,7 +19,7 @@ assets/                        base NMR logo (icon.svg, logo.png)
 wiki/                          documentation, mirrored to the GitHub wiki
 .github/workflows/             CI (ci.yml, wiki-sync.yml)
 ```
-Generated indexes (each lists the same plugins, in that tool's format): `.claude-plugin/marketplace.json` (Claude Code, Copilot CLI), `.agents/plugins/marketplace.json` (Codex), `.cursor-plugin/marketplace.json` (Cursor). Gemini CLI and Antigravity install straight from a plugin repo's URL.
+Generated indexes (each lists the same plugins, in that tool's format): `.claude-plugin/marketplace.json` (Claude Code), `.github/plugin/marketplace.json` (GitHub Copilot), `.agents/plugins/marketplace.json` (Codex), `.cursor-plugin/marketplace.json` (Cursor). Gemini CLI and Antigravity install straight from a plugin repo's URL.
 
 ## Conventions
 - Adding or editing a plugin: edit `plugins.json`, run `scripts/generate-marketplaces.py`, verify with `scripts/generate-marketplaces.py --check`, and document it in `README.md` and `wiki/`.

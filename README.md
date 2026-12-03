@@ -83,7 +83,8 @@ This repo holds a single plugin catalog (`plugins.json`) and generates the marke
 ```
 plugins.json                      source catalog
 scripts/generate-marketplaces.py  generates and validates (--check) the indexes below
-.claude-plugin/marketplace.json   Claude Code and Copilot CLI
+.claude-plugin/marketplace.json   Claude Code (also read by Copilot CLI)
+.github/plugin/marketplace.json   GitHub Copilot (CLI and app)
 .agents/plugins/marketplace.json  Codex
 .cursor-plugin/marketplace.json   Cursor
 ```
