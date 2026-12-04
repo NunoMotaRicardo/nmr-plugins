@@ -20,7 +20,7 @@
         "source": "github",
         "repo": "NunoMotaRicardo/nmr-adlc-v2"
       },
-      "description": "Agentic developer lifecycle v2: optional analyst discovery, PM Request control plane, autonomous coder/tester/reviewer agents, and multi-identity GitHub Apps.",
+      "description": "Agentic developer lifecycle v2: optional analyst discovery, PM Request control plane, autonomous coder/tester/reviewer/improver agents, area-aware routing, OWASP security scans, and multi-identity GitHub Apps.",
       "category": "productivity"
     },
     {
