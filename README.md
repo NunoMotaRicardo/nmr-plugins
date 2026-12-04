@@ -9,7 +9,7 @@ I built it for myself, but the plugins are usable by anyone and contributions ar
 | Plugin | What it is | Repo |
 |---|---|---|
 | `adlc` | My agentic planning and coding workflow (v1): brainstorm, research, plan, implement, review. | [nmr-adlc](https://github.com/NunoMotaRicardo/nmr-adlc) |
-| `adlc-v2` | Three-layer autonomous ADLC (v2): optional analyst, PM Request control plane, coder/tester/reviewer agents, and multi-identity GitHub Apps. | [nmr-adlc-v2](https://github.com/NunoMotaRicardo/nmr-adlc-v2) |
+| `adlc-v2` | Three-layer autonomous ADLC (v2): optional analyst, PM Request control plane, coder/tester/reviewer/improver agents, area-aware routing, OWASP security scans, and multi-identity GitHub Apps. | [nmr-adlc-v2](https://github.com/NunoMotaRicardo/nmr-adlc-v2) |
 | `etoro` | eToro Public API for agents: market data, portfolio, demo-first trading, guided key setup. | [e-toro-plugin-ai](https://github.com/NunoMotaRicardo/e-toro-plugin-ai) |
 | `ibkr-cli` | Token-lean Go CLI and skill for the Interactive Brokers MCP connector, guided OAuth connect. | [ibkr-cli](https://github.com/NunoMotaRicardo/ibkr-cli) |
 | `etoro-cli` | Token-lean Go CLI and skill for the eToro Public API, guided API-key connect. | [etoro-cli](https://github.com/NunoMotaRicardo/etoro-cli) |
