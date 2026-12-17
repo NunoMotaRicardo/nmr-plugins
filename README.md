@@ -64,7 +64,7 @@ For the CLI plugins (`etoro-cli` and `ibkr-cli`), the plugin installs the Agent 
 
 ```bash
 go install github.com/NunoMotaRicardo/etoro-cli/cmd/etoro-cli@latest
-go install github.com/NunoMotaRicardo/ibkr-cli/cmd/ibkr@latest
+go install github.com/NunoMotaRicardo/ibkr-cli/cmd/ibkr-cli@latest
 ```
 
 Claude Code is what I use daily. The other tools are supported on a best-effort basis, so if something doesn't work in yours, please open an issue.

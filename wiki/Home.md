@@ -51,7 +51,7 @@ The marketplace plugins ship the Agent Skills; the CLI binaries are installed se
 
 ```bash
 go install github.com/NunoMotaRicardo/etoro-cli/cmd/etoro-cli@latest
-go install github.com/NunoMotaRicardo/ibkr-cli/cmd/ibkr@latest
+go install github.com/NunoMotaRicardo/ibkr-cli/cmd/ibkr-cli@latest
 ```
 
 Make sure `$(go env GOPATH)/bin` is on your `PATH`. See the [etoro-cli wiki](https://github.com/NunoMotaRicardo/etoro-cli/wiki) and [ibkr-cli wiki](https://github.com/NunoMotaRicardo/ibkr-cli/wiki) for full CLI and skill instructions.
